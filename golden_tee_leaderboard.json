@@ -1,5 +1,11 @@
 [
   {
+    "entry_url": "https://teknoparrot.com/en/Highscore/EntrySpecific?gameId=Daytona3&entryId=787",
+    "game": "Power Putt Live 2013",
+    "scraped_at": "2026-12-01T15:44:13.249689",
+    "query_user_id": "ed20910"
+  },
+  {
     "entry_url": "https://teknoparrot.com/en/Highscore/EntrySpecificGt06?gameId=gt06&entryId=467",
     "game": "Golden Tee Live 2006",
     "course": "Coral Vista",
@@ -114,7 +120,125 @@
     "total_score": "48",
     "score_vs_par": "+12",
     "gsp": "0",
-    "scraped_at": "2026-11-30T22:19:06.703901",
+    "scraped_at": "2026-12-01T15:44:20.056599",
+    "query_user_id": "ed20910"
+  },
+  {
+    "entry_url": "https://teknoparrot.com/en/Highscore/EntrySpecificGt06?gameId=gt06&entryId=466",
+    "game": "Golden Tee Live 2006",
+    "course": "Coral Vista",
+    "date": "16-11-2025 22:57:26",
+    "capture_id": "11161551262025",
+    "holes": [
+      "HOLE",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "OUT",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "IN",
+      "TOT",
+      "+/-",
+      "GSP"
+    ],
+    "distances": [
+      "422",
+      "381",
+      "167",
+      "580",
+      "299",
+      "458",
+      "161",
+      "511",
+      "287",
+      "3266",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-",
+      "3266",
+      "0",
+      "0"
+    ],
+    "pars": [
+      "4",
+      "4",
+      "3",
+      "5",
+      "4",
+      "4",
+      "3",
+      "5",
+      "4",
+      "36",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "36",
+      "0",
+      "0"
+    ],
+    "players": [
+      {
+        "player": "1",
+        "scores": [
+          "3",
+          "4",
+          "6",
+          "4",
+          "4",
+          "4",
+          "3",
+          "7",
+          "5",
+          "40",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "40",
+          "+4",
+          "0"
+        ]
+      }
+    ],
+    "total_score": "40",
+    "score_vs_par": "+4",
+    "gsp": "0",
+    "scraped_at": "2026-12-01T15:44:21.237009",
     "query_user_id": "ed20910"
   },
   {
@@ -232,7 +356,7 @@
     "total_score": "40",
     "score_vs_par": "+4",
     "gsp": "0",
-    "scraped_at": "2026-11-30T22:19:08.109837",
+    "scraped_at": "2026-12-01T15:44:22.412508",
     "query_user_id": "ed20910"
   },
   {
@@ -350,7 +474,7 @@
     "total_score": "47",
     "score_vs_par": "+11",
     "gsp": "0",
-    "scraped_at": "2026-11-30T22:19:09.305266",
+    "scraped_at": "2026-12-01T15:44:23.588553",
     "query_user_id": "ed20910"
   },
   {
@@ -470,7 +594,7 @@
     "gsp": "0",
     "youtube_video": "https://www.youtube.com/watch?v=Q8QAgx86iWM",
     "youtube_embed": "https://www.youtube.com/embed/Q8QAgx86iWM",
-    "scraped_at": "2026-11-30T22:19:10.499243",
+    "scraped_at": "2026-12-01T15:44:24.766480",
     "query_user_id": "ed20910"
   },
   {
@@ -588,7 +712,7 @@
     "total_score": "46",
     "score_vs_par": "+10",
     "gsp": "0",
-    "scraped_at": "2026-11-30T22:19:11.727975",
+    "scraped_at": "2026-12-01T15:44:28.019880",
     "query_user_id": "ed20910"
   },
   {
@@ -708,7 +832,7 @@
     "gsp": "0",
     "youtube_video": "https://www.youtube.com/watch?v=cnnPKOvTJno",
     "youtube_embed": "https://www.youtube.com/embed/cnnPKOvTJno",
-    "scraped_at": "2026-11-30T22:19:12.925559",
+    "scraped_at": "2026-12-01T15:44:29.204954",
     "query_user_id": "ed20910"
   },
   {
@@ -828,7 +952,7 @@
     "gsp": "0",
     "youtube_video": "https://www.youtube.com/watch?v=6_jqFjm7KQI",
     "youtube_embed": "https://www.youtube.com/embed/6_jqFjm7KQI",
-    "scraped_at": "2026-11-30T22:19:14.122978",
+    "scraped_at": "2026-12-01T15:44:30.401624",
     "query_user_id": "ed20910"
   },
   {
@@ -948,7 +1072,7 @@
     "gsp": "0",
     "youtube_video": "https://www.youtube.com/watch?v=vrGOSaBXi7Y",
     "youtube_embed": "https://www.youtube.com/embed/vrGOSaBXi7Y",
-    "scraped_at": "2026-11-30T22:19:15.318331",
+    "scraped_at": "2026-12-01T15:44:31.587041",
     "query_user_id": "ed20910"
   },
   {
@@ -1068,7 +1192,7 @@
     "gsp": "0",
     "youtube_video": "https://www.youtube.com/watch?v=KV6F6js18Uw",
     "youtube_embed": "https://www.youtube.com/embed/KV6F6js18Uw",
-    "scraped_at": "2026-11-30T22:19:16.516920",
+    "scraped_at": "2026-12-01T15:44:32.773888",
     "query_user_id": "ed20910"
   },
   {
@@ -1188,7 +1312,7 @@
     "gsp": "0",
     "youtube_video": "https://www.youtube.com/watch?v=KV6F6js18Uw",
     "youtube_embed": "https://www.youtube.com/embed/KV6F6js18Uw",
-    "scraped_at": "2026-11-30T22:19:17.712314",
+    "scraped_at": "2026-12-01T15:44:33.993174",
     "query_user_id": "ed20910"
   },
   {
@@ -1308,7 +1432,7 @@
     "gsp": "15747",
     "youtube_video": "https://www.youtube.com/watch?v=56slrUAQmRU",
     "youtube_embed": "https://www.youtube.com/embed/56slrUAQmRU",
-    "scraped_at": "2026-11-30T22:19:25.537274",
+    "scraped_at": "2026-12-01T15:44:40.677179",
     "query_user_id": "ed20910"
   },
   {
@@ -1428,7 +1552,7 @@
     "gsp": "0",
     "youtube_video": "https://www.youtube.com/watch?v=3oO3XrvW9oo",
     "youtube_embed": "https://www.youtube.com/embed/3oO3XrvW9oo",
-    "scraped_at": "2026-11-30T22:19:26.731257",
+    "scraped_at": "2026-12-01T15:44:41.878637",
     "query_user_id": "ed20910"
   },
   {
@@ -1548,7 +1672,7 @@
     "gsp": "7706",
     "youtube_video": "https://www.youtube.com/watch?v=wYvuneDZwY0",
     "youtube_embed": "https://www.youtube.com/embed/wYvuneDZwY0",
-    "scraped_at": "2026-11-30T22:19:27.925175",
+    "scraped_at": "2026-12-01T15:44:43.052733",
     "query_user_id": "ed20910"
   },
   {
@@ -1666,7 +1790,7 @@
     "total_score": "58",
     "score_vs_par": "-14",
     "gsp": "31608",
-    "scraped_at": "2026-11-30T22:19:29.118994",
+    "scraped_at": "2026-12-01T15:44:44.235952",
     "query_user_id": "ed20910"
   },
   {
@@ -1786,7 +1910,7 @@
     "gsp": "4893",
     "youtube_video": "https://www.youtube.com/watch?v=wFGu52m4MLM",
     "youtube_embed": "https://www.youtube.com/embed/wFGu52m4MLM",
-    "scraped_at": "2026-11-30T22:19:30.319772",
+    "scraped_at": "2026-12-01T15:44:45.410145",
     "query_user_id": "ed20910"
   },
   {
@@ -1904,7 +2028,7 @@
     "total_score": "65",
     "score_vs_par": "-7",
     "gsp": "0",
-    "scraped_at": "2026-11-30T22:19:31.641133",
+    "scraped_at": "2026-12-01T15:44:46.593655",
     "query_user_id": "ed20910"
   },
   {
@@ -2024,7 +2148,7 @@
     "gsp": "0",
     "youtube_video": "https://www.youtube.com/watch?v=VbBCzSIGhTk",
     "youtube_embed": "https://www.youtube.com/embed/VbBCzSIGhTk",
-    "scraped_at": "2026-11-30T22:19:32.837324",
+    "scraped_at": "2026-12-01T15:44:47.825593",
     "query_user_id": "ed20910"
   },
   {
@@ -2144,7 +2268,7 @@
     "gsp": "0",
     "youtube_video": "https://www.youtube.com/watch?v=kAaTqO_nj7Y",
     "youtube_embed": "https://www.youtube.com/embed/kAaTqO_nj7Y",
-    "scraped_at": "2026-11-30T22:19:34.033061",
+    "scraped_at": "2026-12-01T15:44:49.000964",
     "query_user_id": "ed20910"
   },
   {
@@ -2264,7 +2388,7 @@
     "gsp": "0",
     "youtube_video": "https://www.youtube.com/watch?v=UzExsNLvzl8",
     "youtube_embed": "https://www.youtube.com/embed/UzExsNLvzl8",
-    "scraped_at": "2026-11-30T22:19:35.227623",
+    "scraped_at": "2026-12-01T15:44:50.245000",
     "query_user_id": "ed20910"
   },
   {
@@ -2384,7 +2508,7 @@
     "gsp": "0",
     "youtube_video": "https://www.youtube.com/watch?v=1tRvULH24uU",
     "youtube_embed": "https://www.youtube.com/embed/1tRvULH24uU",
-    "scraped_at": "2026-11-30T22:19:36.419581",
+    "scraped_at": "2026-12-01T15:44:51.426213",
     "query_user_id": "ed20910"
   },
   {
@@ -2504,7 +2628,7 @@
     "gsp": "0",
     "youtube_video": "https://www.youtube.com/watch?v=KV1szqHMdD0",
     "youtube_embed": "https://www.youtube.com/embed/KV1szqHMdD0",
-    "scraped_at": "2026-11-30T22:19:37.614511",
+    "scraped_at": "2026-12-01T15:44:52.598391",
     "query_user_id": "ed20910"
   },
   {
@@ -2622,7 +2746,7 @@
     "total_score": "70",
     "score_vs_par": "-2",
     "gsp": "0",
-    "scraped_at": "2026-11-30T22:19:38.863938",
+    "scraped_at": "2026-12-01T15:44:53.784296",
     "query_user_id": "ed20910"
   },
   {
@@ -2742,7 +2866,7 @@
     "gsp": "0",
     "youtube_video": "https://www.youtube.com/watch?v=4aqiAGS0twE",
     "youtube_embed": "https://www.youtube.com/embed/4aqiAGS0twE",
-    "scraped_at": "2026-11-30T22:19:40.061340",
+    "scraped_at": "2026-12-01T15:44:54.999957",
     "query_user_id": "ed20910"
   },
   {
@@ -2860,7 +2984,7 @@
     "total_score": "72",
     "score_vs_par": "E",
     "gsp": "11804",
-    "scraped_at": "2026-11-30T22:19:41.256427",
+    "scraped_at": "2026-12-01T15:44:56.180482",
     "query_user_id": "ed20910"
   },
   {
@@ -2978,7 +3102,7 @@
     "total_score": "65",
     "score_vs_par": "-7",
     "gsp": "0",
-    "scraped_at": "2026-11-30T22:19:42.451609",
+    "scraped_at": "2026-12-01T15:44:57.357214",
     "query_user_id": "ed20910"
   },
   {
@@ -3098,7 +3222,7 @@
     "gsp": "3981",
     "youtube_video": "https://www.youtube.com/watch?v=uvTw821eO08",
     "youtube_embed": "https://www.youtube.com/embed/uvTw821eO08",
-    "scraped_at": "2026-11-30T22:19:43.644396",
+    "scraped_at": "2026-12-01T15:44:58.540614",
     "query_user_id": "ed20910"
   },
   {
@@ -3218,7 +3342,7 @@
     "gsp": "0",
     "youtube_video": "https://www.youtube.com/watch?v=BBHdycqkaP0",
     "youtube_embed": "https://www.youtube.com/embed/BBHdycqkaP0",
-    "scraped_at": "2026-11-30T22:19:44.841343",
+    "scraped_at": "2026-12-01T15:44:59.714960",
     "query_user_id": "ed20910"
   },
   {
@@ -3338,7 +3462,7 @@
     "gsp": "0",
     "youtube_video": "https://www.youtube.com/watch?v=HYaiMNCX7ig",
     "youtube_embed": "https://www.youtube.com/embed/HYaiMNCX7ig",
-    "scraped_at": "2026-11-30T22:19:46.037155",
+    "scraped_at": "2026-12-01T15:45:00.905486",
     "query_user_id": "ed20910"
   },
   {
@@ -3458,7 +3582,7 @@
     "gsp": "4704",
     "youtube_video": "https://www.youtube.com/watch?v=0yNo-y2mE9w",
     "youtube_embed": "https://www.youtube.com/embed/0yNo-y2mE9w",
-    "scraped_at": "2026-11-30T22:19:47.234543",
+    "scraped_at": "2026-12-01T15:45:02.115141",
     "query_user_id": "ed20910"
   },
   {
@@ -3578,7 +3702,7 @@
     "gsp": "7565",
     "youtube_video": "https://www.youtube.com/watch?v=PcVyF6NFuSM",
     "youtube_embed": "https://www.youtube.com/embed/PcVyF6NFuSM",
-    "scraped_at": "2026-11-30T22:19:48.431305",
+    "scraped_at": "2026-12-01T15:45:03.352572",
     "query_user_id": "ed20910"
   },
   {
@@ -3698,7 +3822,7 @@
     "gsp": "0",
     "youtube_video": "https://www.youtube.com/watch?v=g6FQ8OwxZfE",
     "youtube_embed": "https://www.youtube.com/embed/g6FQ8OwxZfE",
-    "scraped_at": "2026-11-30T22:19:49.627636",
+    "scraped_at": "2026-12-01T15:45:04.618756",
     "query_user_id": "ed20910"
   },
   {
@@ -3818,7 +3942,7 @@
     "gsp": "0",
     "youtube_video": "https://www.youtube.com/watch?v=IaXujd7MnFg",
     "youtube_embed": "https://www.youtube.com/embed/IaXujd7MnFg",
-    "scraped_at": "2026-11-30T22:19:50.821588",
+    "scraped_at": "2026-12-01T15:45:05.809145",
     "query_user_id": "ed20910"
   },
   {
@@ -3938,7 +4062,7 @@
     "gsp": "8070",
     "youtube_video": "https://www.youtube.com/watch?v=cwTY0oFw6lw",
     "youtube_embed": "https://www.youtube.com/embed/cwTY0oFw6lw",
-    "scraped_at": "2026-11-30T22:19:52.016542",
+    "scraped_at": "2026-12-01T15:45:06.992304",
     "query_user_id": "ed20910"
   },
   {
@@ -4058,7 +4182,7 @@
     "gsp": "0",
     "youtube_video": "https://www.youtube.com/watch?v=GeSuqEhwVkw",
     "youtube_embed": "https://www.youtube.com/embed/GeSuqEhwVkw",
-    "scraped_at": "2026-11-30T22:19:53.212380",
+    "scraped_at": "2026-12-01T15:45:08.179082",
     "query_user_id": "ed20910"
   },
   {
@@ -4178,7 +4302,7 @@
     "gsp": "6224",
     "youtube_video": "https://www.youtube.com/watch?v=YRo3Jvvcgeg",
     "youtube_embed": "https://www.youtube.com/embed/YRo3Jvvcgeg",
-    "scraped_at": "2026-11-30T22:19:54.485904",
+    "scraped_at": "2026-12-01T15:45:09.365562",
     "query_user_id": "ed20910"
   },
   {
@@ -4298,7 +4422,7 @@
     "gsp": "3954",
     "youtube_video": "https://www.youtube.com/watch?v=ic92wH_pPJk",
     "youtube_embed": "https://www.youtube.com/embed/ic92wH_pPJk",
-    "scraped_at": "2026-11-30T22:19:55.684862",
+    "scraped_at": "2026-12-01T15:45:10.549719",
     "query_user_id": "ed20910"
   },
   {
@@ -4418,7 +4542,7 @@
     "gsp": "7027",
     "youtube_video": "https://www.youtube.com/watch?v=Fm_Nh0YCbho",
     "youtube_embed": "https://www.youtube.com/embed/Fm_Nh0YCbho",
-    "scraped_at": "2026-11-30T22:19:56.880849",
+    "scraped_at": "2026-12-01T15:45:11.757318",
     "query_user_id": "ed20910"
   },
   {
@@ -4538,7 +4662,7 @@
     "gsp": "4379",
     "youtube_video": "https://www.youtube.com/watch?v=CD5jVrfQXiE",
     "youtube_embed": "https://www.youtube.com/embed/CD5jVrfQXiE",
-    "scraped_at": "2026-11-30T22:19:58.075623",
+    "scraped_at": "2026-12-01T15:45:12.950765",
     "query_user_id": "ed20910"
   },
   {
@@ -4658,7 +4782,7 @@
     "gsp": "14702",
     "youtube_video": "https://www.youtube.com/watch?v=PDRjnSFaEIY",
     "youtube_embed": "https://www.youtube.com/embed/PDRjnSFaEIY",
-    "scraped_at": "2026-11-30T22:19:59.276219",
+    "scraped_at": "2026-12-01T15:45:14.132197",
     "query_user_id": "ed20910"
   },
   {
@@ -4776,7 +4900,7 @@
     "total_score": "73",
     "score_vs_par": "+1",
     "gsp": "0",
-    "scraped_at": "2026-11-30T22:20:00.774716",
+    "scraped_at": "2026-12-01T15:45:15.322059",
     "query_user_id": "ed20910"
   },
   {
@@ -4896,7 +5020,7 @@
     "gsp": "0",
     "youtube_video": "https://www.youtube.com/watch?v=5t5q-0HRA_8",
     "youtube_embed": "https://www.youtube.com/embed/5t5q-0HRA_8",
-    "scraped_at": "2026-11-30T22:20:01.968667",
+    "scraped_at": "2026-12-01T15:45:16.503681",
     "query_user_id": "ed20910"
   },
   {
@@ -5016,7 +5140,7 @@
     "gsp": "0",
     "youtube_video": "https://www.youtube.com/watch?v=UlpDLzg3ZOk",
     "youtube_embed": "https://www.youtube.com/embed/UlpDLzg3ZOk",
-    "scraped_at": "2026-11-30T22:20:03.165065",
+    "scraped_at": "2026-12-01T15:45:17.692373",
     "query_user_id": "ed20910"
   },
   {
@@ -5136,7 +5260,7 @@
     "gsp": "0",
     "youtube_video": "https://www.youtube.com/watch?v=f3B-nUDj270",
     "youtube_embed": "https://www.youtube.com/embed/f3B-nUDj270",
-    "scraped_at": "2026-11-30T22:20:04.361008",
+    "scraped_at": "2026-12-01T15:45:18.868741",
     "query_user_id": "ed20910"
   },
   {
@@ -5256,7 +5380,7 @@
     "gsp": "8093",
     "youtube_video": "https://www.youtube.com/watch?v=7Tyn94heiHI",
     "youtube_embed": "https://www.youtube.com/embed/7Tyn94heiHI",
-    "scraped_at": "2026-11-30T22:20:05.556206",
+    "scraped_at": "2026-12-01T15:45:20.053358",
     "query_user_id": "ed20910"
   },
   {
@@ -5374,7 +5498,7 @@
     "total_score": "76",
     "score_vs_par": "+4",
     "gsp": "0",
-    "scraped_at": "2026-11-30T22:20:06.755096",
+    "scraped_at": "2026-12-01T15:45:21.228951",
     "query_user_id": "ed20910"
   },
   {
@@ -5494,7 +5618,7 @@
     "gsp": "0",
     "youtube_video": "https://www.youtube.com/watch?v=rreNCcmgPn0",
     "youtube_embed": "https://www.youtube.com/embed/rreNCcmgPn0",
-    "scraped_at": "2026-11-30T22:20:07.949373",
+    "scraped_at": "2026-12-01T15:45:22.411030",
     "query_user_id": "ed20910"
   },
   {
@@ -5612,7 +5736,7 @@
     "total_score": "85",
     "score_vs_par": "+13",
     "gsp": "0",
-    "scraped_at": "2026-11-30T22:20:09.143918",
+    "scraped_at": "2026-12-01T15:45:23.585084",
     "query_user_id": "ed20910"
   },
   {
@@ -5732,7 +5856,7 @@
     "gsp": "0",
     "youtube_video": "https://www.youtube.com/watch?v=bPDgcaPM8go",
     "youtube_embed": "https://www.youtube.com/embed/bPDgcaPM8go",
-    "scraped_at": "2026-11-30T22:20:10.397673",
+    "scraped_at": "2026-12-01T15:45:24.819260",
     "query_user_id": "ed20910"
   },
   {
@@ -5852,7 +5976,7 @@
     "gsp": "20180",
     "youtube_video": "https://www.youtube.com/watch?v=Oo-lX5oOEGk",
     "youtube_embed": "https://www.youtube.com/embed/Oo-lX5oOEGk",
-    "scraped_at": "2026-11-30T22:20:11.596169",
+    "scraped_at": "2026-12-01T15:45:26.013561",
     "query_user_id": "ed20910"
   },
   {
@@ -5970,7 +6094,7 @@
     "total_score": "74",
     "score_vs_par": "+2",
     "gsp": "0",
-    "scraped_at": "2026-11-30T22:20:12.792537",
+    "scraped_at": "2026-12-01T15:45:27.232247",
     "query_user_id": "ed20910"
   },
   {
@@ -6088,7 +6212,7 @@
     "total_score": "72",
     "score_vs_par": "E",
     "gsp": "5090",
-    "scraped_at": "2026-11-30T22:20:13.989423",
+    "scraped_at": "2026-12-01T15:45:28.414382",
     "query_user_id": "ed20910"
   },
   {
@@ -6206,7 +6330,7 @@
     "total_score": "66",
     "score_vs_par": "-6",
     "gsp": "0",
-    "scraped_at": "2026-11-30T22:20:15.183639",
+    "scraped_at": "2026-12-01T15:45:29.584489",
     "query_user_id": "ed20910"
   },
   {
@@ -6324,7 +6448,7 @@
     "total_score": "63",
     "score_vs_par": "-9",
     "gsp": "0",
-    "scraped_at": "2026-11-30T22:20:16.382862",
+    "scraped_at": "2026-12-01T15:45:30.778431",
     "query_user_id": "ed20910"
   },
   {
@@ -6442,7 +6566,7 @@
     "total_score": "73",
     "score_vs_par": "+1",
     "gsp": "0",
-    "scraped_at": "2026-11-30T22:20:17.582060",
+    "scraped_at": "2026-12-01T15:45:31.953581",
     "query_user_id": "ed20910"
   },
   {
@@ -6560,7 +6684,7 @@
     "total_score": "68",
     "score_vs_par": "-4",
     "gsp": "0",
-    "scraped_at": "2026-11-30T22:20:18.815072",
+    "scraped_at": "2026-12-01T15:45:33.139451",
     "query_user_id": "ed20910"
   },
   {
@@ -6678,7 +6802,7 @@
     "total_score": "66",
     "score_vs_par": "-6",
     "gsp": "0",
-    "scraped_at": "2026-11-30T22:20:20.010300",
+    "scraped_at": "2026-12-01T15:45:34.322434",
     "query_user_id": "ed20910"
   },
   {
@@ -6796,7 +6920,7 @@
     "total_score": "65",
     "score_vs_par": "-7",
     "gsp": "9434",
-    "scraped_at": "2026-11-30T22:20:21.206881",
+    "scraped_at": "2026-12-01T15:45:35.502227",
     "query_user_id": "ed20910"
   },
   {
@@ -6914,7 +7038,7 @@
     "total_score": "67",
     "score_vs_par": "-5",
     "gsp": "0",
-    "scraped_at": "2026-11-30T22:20:22.403962",
+    "scraped_at": "2026-12-01T15:45:36.672547",
     "query_user_id": "ed20910"
   },
   {
@@ -7032,7 +7156,7 @@
     "total_score": "71",
     "score_vs_par": "-1",
     "gsp": "3058",
-    "scraped_at": "2026-11-30T22:20:23.600035",
+    "scraped_at": "2026-12-01T15:45:37.855182",
     "query_user_id": "ed20910"
   },
   {
@@ -7150,7 +7274,7 @@
     "total_score": "70",
     "score_vs_par": "-2",
     "gsp": "0",
-    "scraped_at": "2026-11-30T22:20:24.795582",
+    "scraped_at": "2026-12-01T15:45:39.032231",
     "query_user_id": "ed20910"
   },
   {
@@ -7270,7 +7394,7 @@
     "gsp": "0",
     "youtube_video": "https://www.youtube.com/watch?v=aKD-rScSa7E",
     "youtube_embed": "https://www.youtube.com/embed/aKD-rScSa7E",
-    "scraped_at": "2026-11-30T22:20:26.048221",
+    "scraped_at": "2026-12-01T15:45:40.211840",
     "query_user_id": "ed20910"
   },
   {
@@ -7390,7 +7514,7 @@
     "gsp": "2475",
     "youtube_video": "https://www.youtube.com/watch?v=3jAiTLFZ3n0",
     "youtube_embed": "https://www.youtube.com/embed/3jAiTLFZ3n0",
-    "scraped_at": "2026-11-30T22:20:27.243736",
+    "scraped_at": "2026-12-01T15:45:41.386465",
     "query_user_id": "ed20910"
   },
   {
@@ -7508,127 +7632,7 @@
     "total_score": "72",
     "score_vs_par": "-1",
     "gsp": "0",
-    "scraped_at": "2026-11-30T22:20:28.438828",
-    "query_user_id": "ed20910"
-  },
-  {
-    "entry_url": "https://teknoparrot.com/en/Highscore/EntrySpecificGt06?gameId=gt16&entryId=482",
-    "game": "Golden Tee Unplugged 2016",
-    "course": "Indigo Mound",
-    "date": "13-11-2025 20:52:56",
-    "capture_id": "11131336292025",
-    "holes": [
-      "HOLE",
-      "1",
-      "2",
-      "3",
-      "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9",
-      "OUT",
-      "10",
-      "11",
-      "12",
-      "13",
-      "14",
-      "15",
-      "16",
-      "17",
-      "18",
-      "IN",
-      "TOT",
-      "+/-",
-      "GSP"
-    ],
-    "distances": [
-      "441",
-      "401",
-      "134",
-      "620",
-      "218",
-      "513",
-      "138",
-      "255",
-      "642",
-      "3362",
-      "419",
-      "443",
-      "152",
-      "359",
-      "410",
-      "249",
-      "389",
-      "239",
-      "250",
-      "2910",
-      "6272",
-      "0",
-      "0"
-    ],
-    "pars": [
-      "4",
-      "4",
-      "3",
-      "5",
-      "4",
-      "5",
-      "3",
-      "4",
-      "5",
-      "37",
-      "4",
-      "4",
-      "3",
-      "4",
-      "5",
-      "4",
-      "5",
-      "3",
-      "4",
-      "36",
-      "73",
-      "0",
-      "0"
-    ],
-    "players": [
-      {
-        "player": "1",
-        "scores": [
-          "4",
-          "3",
-          "4",
-          "5",
-          "5",
-          "5",
-          "3",
-          "3",
-          "4",
-          "36",
-          "3",
-          "4",
-          "4",
-          "4",
-          "5",
-          "3",
-          "9",
-          "4",
-          "5",
-          "41",
-          "77",
-          "+4",
-          "0"
-        ]
-      }
-    ],
-    "total_score": "77",
-    "score_vs_par": "+4",
-    "gsp": "0",
-    "youtube_video": "https://www.youtube.com/watch?v=klWf5BJP8hM",
-    "youtube_embed": "https://www.youtube.com/embed/klWf5BJP8hM",
-    "scraped_at": "2026-11-30T22:20:29.634488",
+    "scraped_at": "2026-12-01T15:45:42.566643",
     "query_user_id": "ed20910"
   },
   {
@@ -7748,7 +7752,7 @@
     "gsp": "5091",
     "youtube_video": "https://www.youtube.com/watch?v=nsShvE-IcZI",
     "youtube_embed": "https://www.youtube.com/embed/nsShvE-IcZI",
-    "scraped_at": "2026-11-30T22:20:30.831800",
+    "scraped_at": "2026-12-01T15:45:43.960821",
     "query_user_id": "ed20910"
   },
   {
@@ -7868,7 +7872,7 @@
     "gsp": "0",
     "youtube_video": "https://www.youtube.com/watch?v=RIep9HIdiTE",
     "youtube_embed": "https://www.youtube.com/embed/RIep9HIdiTE",
-    "scraped_at": "2026-11-30T22:20:32.026674",
+    "scraped_at": "2026-12-01T15:45:45.136675",
     "query_user_id": "ed20910"
   },
   {
@@ -7988,7 +7992,7 @@
     "gsp": "0",
     "youtube_video": "https://www.youtube.com/watch?v=QXUddxTmgcI",
     "youtube_embed": "https://www.youtube.com/embed/QXUddxTmgcI",
-    "scraped_at": "2026-11-30T22:20:33.222419",
+    "scraped_at": "2026-12-01T15:45:46.317877",
     "query_user_id": "ed20910"
   },
   {
@@ -8108,7 +8112,7 @@
     "gsp": "6942",
     "youtube_video": "https://www.youtube.com/watch?v=dKV8a3HHL2o",
     "youtube_embed": "https://www.youtube.com/embed/dKV8a3HHL2o",
-    "scraped_at": "2026-11-30T22:20:34.417882",
+    "scraped_at": "2026-12-01T15:45:47.497386",
     "query_user_id": "ed20910"
   },
   {
@@ -8228,7 +8232,7 @@
     "gsp": "0",
     "youtube_video": "https://www.youtube.com/watch?v=zz-4n7zgtZo",
     "youtube_embed": "https://www.youtube.com/embed/zz-4n7zgtZo",
-    "scraped_at": "2026-11-30T22:20:35.613937",
+    "scraped_at": "2026-12-01T15:45:48.676580",
     "query_user_id": "ed20910"
   },
   {
@@ -8348,7 +8352,7 @@
     "gsp": "0",
     "youtube_video": "https://www.youtube.com/watch?v=BLmIH-LHYpU",
     "youtube_embed": "https://www.youtube.com/embed/BLmIH-LHYpU",
-    "scraped_at": "2026-11-30T22:20:36.819544",
+    "scraped_at": "2026-12-01T15:45:49.850243",
     "query_user_id": "ed20910"
   },
   {
@@ -8468,7 +8472,7 @@
     "gsp": "0",
     "youtube_video": "https://www.youtube.com/watch?v=fm9QNcVD6_g",
     "youtube_embed": "https://www.youtube.com/embed/fm9QNcVD6_g",
-    "scraped_at": "2026-11-30T22:20:38.012692",
+    "scraped_at": "2026-12-01T15:45:51.030247",
     "query_user_id": "ed20910"
   },
   {
@@ -8588,7 +8592,7 @@
     "gsp": "0",
     "youtube_video": "https://www.youtube.com/watch?v=fsc3c1Y5b6M",
     "youtube_embed": "https://www.youtube.com/embed/fsc3c1Y5b6M",
-    "scraped_at": "2026-11-30T22:20:39.210527",
+    "scraped_at": "2026-12-01T15:45:52.209636",
     "query_user_id": "ed20910"
   },
   {
@@ -8708,7 +8712,7 @@
     "gsp": "0",
     "youtube_video": "https://www.youtube.com/watch?v=f08-BZ0sPHE",
     "youtube_embed": "https://www.youtube.com/embed/f08-BZ0sPHE",
-    "scraped_at": "2026-11-30T22:20:40.412793",
+    "scraped_at": "2026-12-01T15:45:53.397103",
     "query_user_id": "ed20910"
   },
   {
@@ -8828,7 +8832,7 @@
     "gsp": "2750",
     "youtube_video": "https://www.youtube.com/watch?v=zDcpDV_hiJc",
     "youtube_embed": "https://www.youtube.com/embed/zDcpDV_hiJc",
-    "scraped_at": "2026-11-30T22:20:41.679616",
+    "scraped_at": "2026-12-01T15:45:54.575817",
     "query_user_id": "ed20910"
   },
   {
@@ -8946,7 +8950,7 @@
     "total_score": "70",
     "score_vs_par": "-3",
     "gsp": "0",
-    "scraped_at": "2026-11-30T22:20:42.874288",
+    "scraped_at": "2026-12-01T15:45:55.758630",
     "query_user_id": "ed20910"
   },
   {
@@ -9066,7 +9070,7 @@
     "gsp": "0",
     "youtube_video": "https://www.youtube.com/watch?v=VzD5DI3TYl8",
     "youtube_embed": "https://www.youtube.com/embed/VzD5DI3TYl8",
-    "scraped_at": "2026-11-30T22:20:44.071176",
+    "scraped_at": "2026-12-01T15:45:56.931131",
     "query_user_id": "ed20910"
   },
   {
@@ -9184,7 +9188,7 @@
     "total_score": "85",
     "score_vs_par": "+13",
     "gsp": "0",
-    "scraped_at": "2026-11-30T22:20:45.265594",
+    "scraped_at": "2026-12-01T15:45:58.145617",
     "query_user_id": "ed20910"
   },
   {
@@ -9302,7 +9306,7 @@
     "total_score": "107",
     "score_vs_par": "+35",
     "gsp": "405",
-    "scraped_at": "2026-11-30T22:20:46.462658",
+    "scraped_at": "2026-12-01T15:45:59.319400",
     "query_user_id": "ed20910"
   },
   {
@@ -9420,7 +9424,7 @@
     "total_score": "55",
     "score_vs_par": "+1",
     "gsp": "78633",
-    "scraped_at": "2026-11-30T22:21:41.625799",
+    "scraped_at": "2026-12-01T15:46:51.159505",
     "query_user_id": "ed20910"
   },
   {
@@ -9538,7 +9542,7 @@
     "total_score": "45",
     "score_vs_par": "-9",
     "gsp": "83130",
-    "scraped_at": "2026-11-30T22:21:42.871839",
+    "scraped_at": "2026-12-01T15:46:52.333192",
     "query_user_id": "ed20910"
   },
   {
@@ -9656,7 +9660,7 @@
     "total_score": "59",
     "score_vs_par": "+5",
     "gsp": "89136",
-    "scraped_at": "2026-11-30T22:21:44.067998",
+    "scraped_at": "2026-12-01T15:46:53.513947",
     "query_user_id": "ed20910"
   },
   {
@@ -9774,7 +9778,7 @@
     "total_score": "59",
     "score_vs_par": "+5",
     "gsp": "71391",
-    "scraped_at": "2026-11-30T22:21:45.261029",
+    "scraped_at": "2026-12-01T15:46:54.689181",
     "query_user_id": "ed20910"
   },
   {
@@ -9892,7 +9896,7 @@
     "total_score": "56",
     "score_vs_par": "+2",
     "gsp": "72670",
-    "scraped_at": "2026-11-30T22:21:46.456091",
+    "scraped_at": "2026-12-01T15:46:55.875310",
     "query_user_id": "ed20910"
   },
   {
@@ -10010,7 +10014,7 @@
     "total_score": "34",
     "score_vs_par": "+8",
     "gsp": "40614",
-    "scraped_at": "2026-11-30T22:21:47.652680",
+    "scraped_at": "2026-12-01T15:46:57.047953",
     "query_user_id": "ed20910"
   },
   {
@@ -10128,7 +10132,7 @@
     "total_score": "35",
     "score_vs_par": "+9",
     "gsp": "49002",
-    "scraped_at": "2026-11-30T22:21:48.850811",
+    "scraped_at": "2026-12-01T15:46:58.228184",
     "query_user_id": "ed20910"
   },
   {
@@ -10246,7 +10250,7 @@
     "total_score": "31",
     "score_vs_par": "+5",
     "gsp": "27706",
-    "scraped_at": "2026-11-30T22:21:50.045728",
+    "scraped_at": "2026-12-01T15:46:59.407430",
     "query_user_id": "ed20910"
   },
   {
@@ -10364,7 +10368,7 @@
     "total_score": "23",
     "score_vs_par": "-3",
     "gsp": "39388",
-    "scraped_at": "2026-11-30T22:21:51.240796",
+    "scraped_at": "2026-12-01T15:47:00.594496",
     "query_user_id": "ed20910"
   },
   {
@@ -10482,7 +10486,7 @@
     "total_score": "34",
     "score_vs_par": "+8",
     "gsp": "33579",
-    "scraped_at": "2026-11-30T22:21:52.433440",
+    "scraped_at": "2026-12-01T15:47:01.776253",
     "query_user_id": "ed20910"
   },
   {
@@ -10602,7 +10606,7 @@
     "gsp": "37914",
     "youtube_video": "https://www.youtube.com/watch?v=hUfhkkfDPH4",
     "youtube_embed": "https://www.youtube.com/embed/hUfhkkfDPH4",
-    "scraped_at": "2026-11-30T22:21:53.628902",
+    "scraped_at": "2026-12-01T15:47:02.967467",
     "query_user_id": "ed20910"
   },
   {
@@ -10720,7 +10724,7 @@
     "total_score": "22",
     "score_vs_par": "-4",
     "gsp": "34447",
-    "scraped_at": "2026-11-30T22:21:54.823541",
+    "scraped_at": "2026-12-01T15:47:04.167090",
     "query_user_id": "ed20910"
   },
   {
@@ -10838,7 +10842,7 @@
     "total_score": "23",
     "score_vs_par": "-3",
     "gsp": "38410",
-    "scraped_at": "2026-11-30T22:21:56.018121",
+    "scraped_at": "2026-12-01T15:47:05.383175",
     "query_user_id": "ed20910"
   },
   {
@@ -10956,7 +10960,7 @@
     "total_score": "40",
     "score_vs_par": "-17",
     "gsp": "104181",
-    "scraped_at": "2026-11-30T22:21:57.211274",
+    "scraped_at": "2026-12-01T15:47:06.567705",
     "query_user_id": "ed20910"
   },
   {
@@ -11074,7 +11078,7 @@
     "total_score": "59",
     "score_vs_par": "+5",
     "gsp": "67191",
-    "scraped_at": "2026-11-30T22:21:58.456911",
+    "scraped_at": "2026-12-01T15:47:07.744421",
     "query_user_id": "ed20910"
   },
   {
@@ -11192,7 +11196,7 @@
     "total_score": "65",
     "score_vs_par": "+11",
     "gsp": "74967",
-    "scraped_at": "2026-11-30T22:21:59.650215",
+    "scraped_at": "2026-12-01T15:47:08.926961",
     "query_user_id": "ed20910"
   },
   {
@@ -11310,7 +11314,7 @@
     "total_score": "49",
     "score_vs_par": "-8",
     "gsp": "87904",
-    "scraped_at": "2026-11-30T22:22:00.846731",
+    "scraped_at": "2026-12-01T15:47:10.104074",
     "query_user_id": "ed20910"
   },
   {
@@ -11428,7 +11432,7 @@
     "total_score": "60",
     "score_vs_par": "+3",
     "gsp": "67280",
-    "scraped_at": "2026-11-30T22:22:02.042070",
+    "scraped_at": "2026-12-01T15:47:11.290552",
     "query_user_id": "ed20910"
   },
   {
@@ -11546,7 +11550,7 @@
     "total_score": "56",
     "score_vs_par": "-1",
     "gsp": "49381",
-    "scraped_at": "2026-11-30T22:22:03.237380",
+    "scraped_at": "2026-12-01T15:47:12.468852",
     "query_user_id": "ed20910"
   },
   {
@@ -11664,7 +11668,7 @@
     "total_score": "54",
     "score_vs_par": "-3",
     "gsp": "76293",
-    "scraped_at": "2026-11-30T22:22:04.433969",
+    "scraped_at": "2026-12-01T15:47:13.648701",
     "query_user_id": "ed20910"
   },
   {
@@ -11782,7 +11786,7 @@
     "total_score": "68",
     "score_vs_par": "+14",
     "gsp": "85500",
-    "scraped_at": "2026-11-30T22:22:05.629788",
+    "scraped_at": "2026-12-01T15:47:15.142507",
     "query_user_id": "ed20910"
   },
   {
@@ -11900,7 +11904,7 @@
     "total_score": "45",
     "score_vs_par": "-9",
     "gsp": "87100",
-    "scraped_at": "2026-11-30T22:22:06.823010",
+    "scraped_at": "2026-12-01T15:47:16.329620",
     "query_user_id": "ed20910"
   },
   {
@@ -12018,7 +12022,7 @@
     "total_score": "50",
     "score_vs_par": "-4",
     "gsp": "79424",
-    "scraped_at": "2026-11-30T22:22:08.017049",
+    "scraped_at": "2026-12-01T15:47:17.511900",
     "query_user_id": "ed20910"
   },
   {
@@ -12136,7 +12140,7 @@
     "total_score": "64",
     "score_vs_par": "+10",
     "gsp": "93974",
-    "scraped_at": "2026-11-30T22:22:09.213382",
+    "scraped_at": "2026-12-01T15:47:18.694498",
     "query_user_id": "ed20910"
   },
   {
@@ -12254,7 +12258,7 @@
     "total_score": "51",
     "score_vs_par": "-3",
     "gsp": "88705",
-    "scraped_at": "2026-11-30T22:22:10.408029",
+    "scraped_at": "2026-12-01T15:47:19.878864",
     "query_user_id": "ed20910"
   },
   {
@@ -12372,7 +12376,7 @@
     "total_score": "41",
     "score_vs_par": "-17",
     "gsp": "85938",
-    "scraped_at": "2026-11-30T22:22:11.604467",
+    "scraped_at": "2026-12-01T15:47:21.068944",
     "query_user_id": "ed20910"
   },
   {
@@ -12490,7 +12494,7 @@
     "total_score": "54",
     "score_vs_par": "-4",
     "gsp": "84354",
-    "scraped_at": "2026-11-30T22:22:12.801009",
+    "scraped_at": "2026-12-01T15:47:22.295598",
     "query_user_id": "ed20910"
   },
   {
@@ -12608,7 +12612,7 @@
     "total_score": "50",
     "score_vs_par": "-7",
     "gsp": "93784",
-    "scraped_at": "2026-11-30T22:22:14.041858",
+    "scraped_at": "2026-12-01T15:47:23.481222",
     "query_user_id": "ed20910"
   },
   {
@@ -12726,7 +12730,7 @@
     "total_score": "56",
     "score_vs_par": "-1",
     "gsp": "98282",
-    "scraped_at": "2026-11-30T22:22:15.236407",
+    "scraped_at": "2026-12-01T15:47:24.670566",
     "query_user_id": "ed20910"
   },
   {
@@ -12844,7 +12848,7 @@
     "total_score": "45",
     "score_vs_par": "-12",
     "gsp": "118742",
-    "scraped_at": "2026-11-30T22:22:16.432070",
+    "scraped_at": "2026-12-01T15:47:25.859316",
     "query_user_id": "ed20910"
   },
   {
@@ -12962,7 +12966,7 @@
     "total_score": "52",
     "score_vs_par": "-5",
     "gsp": "92317",
-    "scraped_at": "2026-11-30T22:22:17.629844",
+    "scraped_at": "2026-12-01T15:47:27.048825",
     "query_user_id": "ed20910"
   },
   {
@@ -13080,7 +13084,127 @@
     "total_score": "22",
     "score_vs_par": "-4",
     "gsp": "30450",
-    "scraped_at": "2026-11-30T22:22:18.826234",
+    "scraped_at": "2026-12-01T15:47:28.235705",
     "query_user_id": "ed20910"
+  },
+  {
+    "entry_url": "https://teknoparrot.com/en/Highscore/EntrySpecificGt06?gameId=gt06&entryId=469",
+    "game": "Golden Tee Live 2006",
+    "course": "Coral Vista",
+    "date": "17-11-2025 04:35:02",
+    "capture_id": "11162113292025",
+    "holes": [
+      "HOLE",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "OUT",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "IN",
+      "TOT",
+      "+/-",
+      "GSP"
+    ],
+    "distances": [
+      "398",
+      "360",
+      "166",
+      "586",
+      "301",
+      "471",
+      "166",
+      "524",
+      "276",
+      "3248",
+      "492",
+      "583",
+      "214",
+      "183",
+      "425",
+      "253",
+      "469",
+      "174",
+      "261",
+      "3054",
+      "6302",
+      "0",
+      "0"
+    ],
+    "pars": [
+      "4",
+      "4",
+      "3",
+      "5",
+      "4",
+      "4",
+      "3",
+      "5",
+      "4",
+      "36",
+      "4",
+      "5",
+      "4",
+      "3",
+      "4",
+      "4",
+      "5",
+      "3",
+      "4",
+      "36",
+      "72",
+      "0",
+      "0"
+    ],
+    "players": [
+      {
+        "player": "1",
+        "scores": [
+          "5",
+          "4",
+          "4",
+          "6",
+          "8",
+          "6",
+          "4",
+          "9",
+          "7",
+          "53",
+          "4",
+          "8",
+          "6",
+          "3",
+          "8",
+          "5",
+          "6",
+          "7",
+          "8",
+          "55",
+          "108",
+          "+36",
+          "7928"
+        ]
+      }
+    ],
+    "total_score": "108",
+    "score_vs_par": "+36",
+    "gsp": "7928",
+    "youtube_video": "https://www.youtube.com/watch?v=omq8bfMBGmg",
+    "youtube_embed": "https://www.youtube.com/embed/omq8bfMBGmg",
+    "scraped_at": "2026-12-01T15:47:45.753858",
+    "query_user_id": "Paladin242"
   }
 ]
